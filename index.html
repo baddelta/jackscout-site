@@ -21,19 +21,32 @@
     <div class="report" aria-label="Sample JackScout results">
       <div class="title">Auto test · sample results</div>
       <div class="row"><b>Link</b><span class="ok">1000 Mbps full duplex</span></div>
-      <div class="row"><b>Switch</b><span>access-sw-01 · port 1/0/14</span></div>
-      <div class="row"><b>Data VLAN</b><span>10</span></div>
-      <div class="row"><b>Voice VLAN</b><span>20</span></div>
+      <div class="row"><b>Switch</b><span>access-sw-01 · port Gi1/0/17</span></div>
+      <div class="row"><b>Data VLAN</b><span>30</span></div>
+      <div class="row"><b>Voice VLAN</b><span>99</span></div>
       <div class="row"><b>DHCP</b><span class="ok">192.0.2.57/24 in 41 ms</span></div>
       <div class="row"><b>DNS</b><span class="ok">example.com → 93.184.215.14</span></div>
       <div class="row"><b>Internet</b><span class="ok">reachable</span></div>
       <div class="row"><b>Key devices</b><span class="ok">3/3 answered</span></div>
-      <div class="row"><b>802.1X</b><span class="warn">not enforced</span></div>
+      <div class="row"><b>802.1X</b><span class="warn">none heard</span></div>
     </div>
   </div>
 </header>
 
 <main>
+  <section class="shots">
+    <div class="wrap">
+      <h2>See It Work</h2>
+      <p class="sub">Screens from JackScout's demo mode, on a simulated switch and network.</p>
+      <div class="strip">
+        <figure><img src="screens/jack.png" width="540" height="1080" loading="lazy" alt="Jack Test: auto test results with every step passing"><figcaption>Jack Test</figcaption></figure>
+        <figure><img src="screens/tools.png" width="540" height="1080" loading="lazy" alt="Tools: DHCP lease details"><figcaption>DHCP details</figcaption></figure>
+        <figure><img src="screens/keys.png" width="540" height="1080" loading="lazy" alt="Key Devices: four hosts reachable"><figcaption>Key Devices</figcaption></figure>
+        <figure><img src="screens/wifi.png" width="540" height="1080" loading="lazy" alt="Phone Network: Wi-Fi scan of nearby access points"><figcaption>Wi-Fi scan</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <h2>Jack Test</h2>

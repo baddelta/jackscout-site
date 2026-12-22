@@ -77,3 +77,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 @media (max-width: 760px) {
   .hero .wrap { grid-template-columns: 1fr; padding-top: 40px; padding-bottom: 40px; }
 }
+
+/* Screenshot strip: scrolls sideways on narrow screens */
+.strip { display: grid; grid-template-columns: repeat(4, minmax(200px, 1fr)); gap: 20px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
+.strip figure { margin: 0; scroll-snap-align: start; }
+.strip img { width: 100%; height: auto; display: block; border-radius: 22px; border: 1px solid var(--line); box-shadow: 0 12px 30px rgba(11,42,60,.18); background: #141218; }
+.strip figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-top: 10px; }

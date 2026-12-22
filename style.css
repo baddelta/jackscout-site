@@ -95,3 +95,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .phones { position: static; max-width: 500px; margin: 0 auto; width: 100%; }
 }
 @media (max-width: 560px) { .feature .grid { grid-template-columns: 1fr; } .phones { gap: 12px; } .phones img:nth-child(2) { margin-top: 24px; } }
+
+/* Beta join section */
+.beta { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.beta .steps { list-style: none; padding: 0; margin: 24px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.beta .steps li { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.beta .steps span { color: var(--muted); font-size: 16px; }
+.badge.ghost { background: transparent; color: var(--teal); border: 2px solid var(--teal); padding: 10px 18px; }
+.beta .note { color: var(--muted); font-size: 15px; margin: 0; }
+@media (prefers-color-scheme: dark) { .badge.ghost { color: var(--amber); border-color: var(--amber); } }
+@media (max-width: 560px) { .beta .steps { grid-template-columns: 1fr; } }

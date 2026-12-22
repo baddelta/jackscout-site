@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- JackScout icon source on the 108x108 adaptive-icon canvas. Launchers show the central 72x72,
+     masked (often to a circle of r=36 at 54,54). The viewBox below crops to that visible area.
+     app/src/main/res/drawable/ic_launcher_*.xml use the same paths and the same 1.15 group scale. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E5A6B"/>
+      <stop offset="1" stop-color="#0B2A3C"/>
+    </linearGradient>
+    <clipPath id="mask"><circle cx="54" cy="54" r="36"/></clipPath>
+  </defs>
+  <g clip-path="url(#mask)">
+    <!-- background layer -->
+    <rect width="108" height="108" fill="url(#bg)"/>
+    <!-- foreground layer -->
+    <g transform="translate(54 54) scale(1.15) translate(-54 -54)">
+      <!-- RJ45 jack face: housing, port with keyway notch, eight contacts -->
+      <path fill="#E8F1F2" d="M36,33 h32 a4,4 0 0 1 4,4 v28 a4,4 0 0 1 -4,4 h-32 a4,4 0 0 1 -4,-4 v-28 a4,4 0 0 1 4,-4 z"/>
+      <path fill="#0B2A3C" d="M37,38 h30 v22 h-8 v4 h-14 v-4 h-8 z"/>
+      <path fill="#F5B83D" d="M39.4,38h1.8v6h-1.8z M43.0,38h1.8v6h-1.8z M46.6,38h1.8v6h-1.8z M50.2,38h1.8v6h-1.8z M53.8,38h1.8v6h-1.8z M57.4,38h1.8v6h-1.8z M61.0,38h1.8v6h-1.8z M64.6,38h1.8v6h-1.8z"/>
+      <!-- magnifier: navy halo, tinted lens, amber ring and handle -->
+      <path fill="none" stroke="#0B2A3C" stroke-width="7.5" stroke-linecap="round" d="M70.5,69.5 L74,73"/>
+      <circle cx="66" cy="65" r="6.5" fill="#0E5A6B" fill-opacity="0.9" stroke="#0B2A3C" stroke-width="6.5"/>
+      <circle cx="66" cy="65" r="6.5" fill="none" stroke="#F5B83D" stroke-width="3.2"/>
+      <path fill="none" stroke="#F5B83D" stroke-width="3.8" stroke-linecap="round" d="M70.5,69.5 L74,73"/>
+    </g>
+  </g>
+</svg>

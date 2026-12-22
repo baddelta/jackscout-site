@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JackScout: Network Tester for Android</title>
+<meta name="description" content="Test Ethernet jacks with an Android phone and a USB-C adapter: switch port, VLANs, DHCP, 802.1X and more, plus Wi-Fi and network tools.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="brand"><img src="icon.svg" alt=""><span>JackScout</span></div>
+      <h1>What's behind <em>this jack?</em></h1>
+      <p class="lede">JackScout turns an Android phone and a USB-C Ethernet adapter into a jack tester.
+        Plug in, tap once, and see the switch, port, VLANs, DHCP and internet path behind any wall jack.</p>
+      <span class="badge soon">Coming soon to Google Play</span>
+    </div>
+    <div class="report" aria-label="Sample JackScout results">
+      <div class="title">Auto test · sample results</div>
+      <div class="row"><b>Link</b><span class="ok">1000 Mbps full duplex</span></div>
+      <div class="row"><b>Switch</b><span>access-sw-01 · port 1/0/14</span></div>
+      <div class="row"><b>Data VLAN</b><span>10</span></div>
+      <div class="row"><b>Voice VLAN</b><span>20</span></div>
+      <div class="row"><b>DHCP</b><span class="ok">192.0.2.57/24 in 41 ms</span></div>
+      <div class="row"><b>DNS</b><span class="ok">example.com → 93.184.215.14</span></div>
+      <div class="row"><b>Internet</b><span class="ok">reachable</span></div>
+      <div class="row"><b>Key devices</b><span class="ok">3/3 answered</span></div>
+      <div class="row"><b>802.1X</b><span class="warn">not enforced</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>Jack Test</h2>
+      <p class="sub">With a USB-C Ethernet adapter, JackScout talks to the wire directly, with its own network stack, so it
+        sees what a computer plugged into that jack would see.</p>
+      <div class="grid">
+        <div class="card"><h3>Switch and port</h3><p>Switch name, port, description, VLANs, PoE and management address from LLDP and CDP.</p></div>
+        <div class="card"><h3>VLANs</h3><p>Data and voice VLANs, plus every 802.1Q tag seen on the port. DHCP on any VLAN.</p></div>
+        <div class="card"><h3>Addressing</h3><p>Full DHCP with lease details and timing, or a static IP after a duplicate-address check.</p></div>
+        <div class="card"><h3>802.1X</h3><p>Finds out whether the port asks for authentication, and tests a login with a test account.</p></div>
+        <div class="card"><h3>IPv6</h3><p>Router advertisements, SLAAC, DHCPv6 offers and IPv6 ping.</p></div>
+        <div class="card"><h3>Connectivity</h3><p>Ping, traceroute, DNS of any record type, HTTP checks and the jack's public IP.</p></div>
+        <div class="card"><h3>Key devices</h3><p>Your own list of servers, printers and controllers that must answer from the jack.</p></div>
+        <div class="card"><h3>Problem alerts</h3><p>Slow link, half duplex, VLAN mismatch, rogue DHCP server or IPv6 router, duplicate IP.</p></div>
+        <div class="card"><h3>Reports</h3><p>A plain-text report saved on the phone after every test, ready to share.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Phone Network</h2>
+      <p class="sub">Tools that use the phone's own Wi-Fi or cellular connection, with or without the adapter.</p>
+      <div class="grid">
+        <div class="card"><h3>Connection details</h3><p>Addresses, gateway, DNS, signal, band, channel, link rate and Wi-Fi standard.</p></div>
+        <div class="card"><h3>Wi-Fi scan</h3><p>Every access point in range with channel, width, security and channel crowding.</p></div>
+        <div class="card"><h3>Speed test</h3><p>Latency, jitter, download and upload.</p></div>
+        <div class="card"><h3>Lookups</h3><p>Ping, traceroute, DNS, web fetch, public IP, IP lookup and whois.</p></div>
+        <div class="card"><h3>Scans</h3><p>A sweep of the local subnet and a port scan of any host.</p></div>
+        <div class="card"><h3>Utilities</h3><p>Wake-on-LAN and a subnet calculator.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>What You Need</h2>
+      <ul class="needs">
+        <li>An Android phone with USB host (OTG) support, running Android 8.0 or later</li>
+        <li>A USB-C Ethernet adapter with CDC-ECM mode. Verified with ASIX AX88179A adapters; Realtek RTL8152, 8153 and 8156 adapters are expected to work.</li>
+        <li>No account, no ads, no analytics. Results stay on your phone.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>JackScout</span>
+    <a href="privacy/">Privacy Policy</a>
+  </div>
+</footer>
+</body>
+</html>
